@@ -8,7 +8,7 @@ $stmt-> execute();
 $images= $stmt ->fetchAll(PDO::FETCH_ASSOC);
 ?>
 <main class= "container mt-4">
-<h1 class="mb-4">Team images</h1>
+<h1 class="mb-4">image gallery</h1>
     <?php if (empty($images)): ?>
         <p>No image available yet.</p>
     <?php else: ?>

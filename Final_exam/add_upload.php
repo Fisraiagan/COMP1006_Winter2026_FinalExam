@@ -9,7 +9,7 @@ require "includes/header.php";
             <label for="imageTitle" class="form-label">Image title</label>
             <input type="text" class="form-control" id="imageTitle" name="imageTitle" required>
 
-            <label for="name" class="form-label"> team image</label>
+            <label for="name" class="form-label">File Image</label>
             <input type="file" class="form-control" id="image" name="image" required>
 
             <button type="submit" class="btn btn-primary mt-3">Upload Image</button>
